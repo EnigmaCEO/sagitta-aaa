@@ -171,6 +171,13 @@ table.portfolio-table select {
   box-sizing: border-box;
 }
 
+/* On phones the table scrolls sideways inside its card instead of squashing its columns. */
+@media (max-width: 760px) {
+  table.portfolio-table {
+    min-width: 860px;
+  }
+}
+
 /* NEW: lightweight tooltip (use on any element with class="tooltip" and data-tooltip="...") */
 .tooltip {
   position: relative;

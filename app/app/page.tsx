@@ -6151,7 +6151,7 @@ export default function Page() {
           <div style={{ height: 12 }} />
 
           {/* NEW: Portfolio table + inline add row */}
-          <div style={{ maxHeight: "55vh", overflowY: "auto", overflowX: "hidden", paddingRight: 2 }}>
+          <div style={{ maxHeight: "55vh", overflowY: "auto", overflowX: "auto", paddingRight: 2 }}>
             <table className="portfolio-table" style={{ width: "100%" }}>
               <colgroup>
                 <col style={{ width: "6%" }} />
@@ -6346,7 +6346,7 @@ export default function Page() {
 
           {/* Inline add row (outside scroll container) */}
           {(authorityLevel ?? 0) > 0 && (
-            <div style={{ marginTop: 10 }}>
+            <div style={{ marginTop: 10, overflowX: "auto" }}>
               <table className="portfolio-table" style={{ width: "100%" }}>
                 <colgroup>
                   <col style={{ width: "6%" }} />
@@ -6700,7 +6700,7 @@ export default function Page() {
             </div>
 
             {/* CHANGE: make regime wider */}
-            <div style={{ flex: "1.6 1 420px", minWidth: 420 }}>
+            <div style={{ flex: "1.6 1 420px", minWidth: "min(100%, 420px)" }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
                 <h3 style={{ margin: 0 }}>Decision Context (Regime)</h3>
                 <button onClick={resetRegimeToVersionDefaults} disabled={loading || authorityLevel === 0}>
